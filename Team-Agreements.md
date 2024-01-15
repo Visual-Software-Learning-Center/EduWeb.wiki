@@ -1,6 +1,3 @@
-# Team Agreements
-
-
 Definition of Done, A ticket is considered done when:
 - Everything defined in the acceptance criteria is completed and reviewed
 - PR is created and build is passing
